@@ -1,3 +1,8 @@
+NAMA   : FARHAN ALJIHADILLAH
+NIM    : 231011403639
+KELAS  : 07TPLE017
+
+===============================================================================================================================================================================================================
 # BayarKita — Aplikasi Pembayaran Digital (Simulasi)
 
 Project UAS Frontend Development (View Layer). Aplikasi ini dibuat menggunakan HTML5, CSS3, dan Vanilla JavaScript tanpa backend, database, atau API nyata.
