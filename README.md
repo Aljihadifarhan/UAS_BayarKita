@@ -1,6 +1,6 @@
-NAMA   : FARHAN ALJIHADILLAH
-NIM    : 231011403639
-KELAS  : 07TPLE017
+NAMA   : FARHAN ALJIHADILLAH   
+NIM    : 231011403639  
+KELAS  : 07TPLE017  
 
 ===============================================================================================================================================================================================================
 # BayarKita — Aplikasi Pembayaran Digital (Simulasi)
@@ -66,8 +66,7 @@ Setiap NIM memiliki 8 item tagihan. Dua item pertama ditandai lunas, sisanya dap
 - `style.css` — tampilan, responsivitas, dan print stylesheet.
 - `app.js` — data dummy, validasi, interaksi, pembayaran simulasi, dan LocalStorage.
 
-## Screenshot
-Tambahkan screenshot tampilan desktop dan mobile setelah aplikasi dijalankan untuk melengkapi pengumpulan UAS.
+## Screenshoot
 <img width="1886" height="915" alt="image" src="https://github.com/user-attachments/assets/06e9edea-c0eb-410b-b7c9-77d8f50b8087" />
 <img width="1611" height="906" alt="image" src="https://github.com/user-attachments/assets/bcd263bb-d71d-4124-ae63-5681c6cbda86" />
 <img width="1871" height="912" alt="image" src="https://github.com/user-attachments/assets/d223f5a4-8dc9-48b8-80e9-62e049eceac9" />
