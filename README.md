@@ -68,3 +68,11 @@ Setiap NIM memiliki 8 item tagihan. Dua item pertama ditandai lunas, sisanya dap
 
 ## Screenshot
 Tambahkan screenshot tampilan desktop dan mobile setelah aplikasi dijalankan untuk melengkapi pengumpulan UAS.
+<img width="1886" height="915" alt="image" src="https://github.com/user-attachments/assets/06e9edea-c0eb-410b-b7c9-77d8f50b8087" />
+<img width="1611" height="906" alt="image" src="https://github.com/user-attachments/assets/bcd263bb-d71d-4124-ae63-5681c6cbda86" />
+<img width="1871" height="912" alt="image" src="https://github.com/user-attachments/assets/d223f5a4-8dc9-48b8-80e9-62e049eceac9" />
+<img width="1815" height="907" alt="image" src="https://github.com/user-attachments/assets/7f458fbb-1254-41be-aad5-d8d73e956743" />
+<img width="1873" height="906" alt="image" src="https://github.com/user-attachments/assets/ddef0532-c643-42b8-ab42-ae5d9ac46d7e" />
+
+
+
